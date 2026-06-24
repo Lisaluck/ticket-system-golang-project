@@ -1,0 +1,16 @@
+# Binaries
+*.exe
+ticket-system
+
+# Database
+*.db
+
+# Frontend build artifacts (dist is committed for Docker/embed)
+node_modules/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
