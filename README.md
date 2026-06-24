@@ -141,18 +141,47 @@ curl -X PATCH http://localhost:8080/tickets/1/status \
 
 Copy `.env.example` to `.env` and adjust values as needed.
 
+## GitHub Repository
+
+**Repo:** [github.com/Lisaluck/ticket-system](https://github.com/Lisaluck/ticket-system)
+
+### Push to GitHub (one-time setup)
+
+```powershell
+# 1. Login to GitHub (browser opens)
+gh auth login
+
+# 2. Create repo and push
+cd "c:\Users\leeli\OneDrive\Documents\eva bharat"
+gh repo create Lisaluck/ticket-system --public --source=. --remote=origin --push
+```
+
+If the repo already exists:
+
+```powershell
+git remote add origin https://github.com/Lisaluck/ticket-system.git
+git push -u origin main
+```
+
 ## Deployment
 
-**Deployed URL:** _To be added after deployment_
+**Deployed URL:** _Add after Render deploy_
 
-**Health Check URL:** _To be added after deployment_
+**Health Check URL:** _Add after Render deploy_ (e.g. `https://your-app.onrender.com/health`)
 
-### Deployment Options (Free Tier)
+### Deploy on Render (free tier)
+
+1. Push code to [GitHub](https://github.com/Lisaluck/ticket-system)
+2. Go to [render.com](https://render.com) → **New** → **Blueprint**
+3. Connect GitHub account → select `Lisaluck/ticket-system`
+4. Render reads `render.yaml` automatically
+5. Click **Apply** — deploy starts (~2–3 min)
+6. Copy your public URL (e.g. `https://ticket-system-xxxx.onrender.com`)
+
+### Other free options
 
 - [Railway](https://railway.app)
 - [Fly.io](https://fly.io)
-- [Render](https://render.com)
-- [Google Cloud Run](https://cloud.google.com/run) (free tier)
 
 ## Assumptions
 
